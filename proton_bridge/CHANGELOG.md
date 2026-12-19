@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.27.2-36
+
+- Updated Debian trixie-slim base image.
+
 ## 3.27.2-35
 
 - Updated Debian trixie-slim base image.
